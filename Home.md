@@ -2,7 +2,7 @@ Olá parceiro, bem-vindo à página de dúvidas frequentes do Geraldo, o painel 
 ***
 
 ### [Painel de pedidos](https://github.com/aiqguarapuava/guia-geraldo/wiki/Painel-de-pedidos)
-### Avaliações
+### [Avaliações](https://github.com/aiqguarapuava/faq-geraldo/wiki/Avalia%C3%A7%C3%B5es)
 ### Menu da loja
 
 - #### Cardápio
